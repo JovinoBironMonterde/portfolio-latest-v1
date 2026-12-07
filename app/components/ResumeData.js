@@ -4,7 +4,7 @@ export const profile = {
   name: "Jovino Monterde",
   title: "Frontend Developer",
   initials: "JM",
-  bio: "I'm a dedicated frontend developer who enjoys creating user-friendly and visually appealing web experiences. With over 3 years of experience, I've been fortunate to work on a variety of projects, including single-page applications and e-commerce platforms, continually learning and growing along the way.",
+  bio: "I'm a dedicated frontend developer who enjoys creating user-friendly and visually appealing web experiences. With 4 years of experience, I've been fortunate to work on a variety of projects, including single-page applications and e-commerce platforms, continually learning and growing along the way.",
   avatar: "/assets/img/sdsdsd.png", // set to "/avatar.jpg" when image is available
 };
 export const contact = [
